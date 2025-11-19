@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 30px;
+    animation: efeito2 0.7s infinite alternate;
+}
+
+h1{
+    margin-top: 100px;
+    font-size: 2rem;
+    color: rgb(240, 14, 14);
+    margin-bottom: 100px;
+    animation: efeito1 3s infinite;
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+img{
+    width: 300px;
+    overflow: auto;
+    border-radius: 10%;
+    animation: efeito3 3s infinite;
+}
+
+@keyframes efeito1{
+    0%{
+        font-size: 2.3rem;
+        text-shadow: 0 0 10px rgb(223, 84, 3);
+    }
+    50%{
+        font-size: 2rem;
+        text-shadow: none;
+    }
+    100%{
+        font-size: 2.3rem;
+        text-shadow: 0 0 10px rgb(255, 3, 3);
+    }
+}
+
+@keyframes efeito2{
+    0%{
+        background: #fff;
+    }
+    70%{
+        background-image: linear-gradient(to right, #fff, #000);
+    }
+    100%{
+        background-image: linear-gradient(to right, #000, #fff);
+    }
+}
+
+@keyframes efeito3{
+    0%{
+        transform: scaleX(3);
+    }
+    50%{
+        transform: scaleY(1.5);
+    }
+    100%{
+        transform: scaleX(1.5);
+    }
+}
+
+
